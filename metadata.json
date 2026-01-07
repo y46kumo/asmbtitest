@@ -1,0 +1,5 @@
+{
+  "name": "성격 유형 검사 (MBTI Test)",
+  "description": "당신의 진정한 자아를 발견하세요. 20개의 문항을 통해 당신의 MBTI 유형을 분석하고, Gemini AI가 제공하는 심층적인 성격 분석과 조언을 받아보세요.",
+  "requestFramePermissions": []
+}
